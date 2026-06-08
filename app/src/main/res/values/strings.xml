@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">VideoPlayerLab</string>
+    <string name="video_title">Frame Counter (ExoPlayer Demo)</string>
+    <string name="rewind_indicator">-10s</string>
+    <string name="forward_indicator">+10s</string>
+    <string name="pip_button">Picture in Picture</string>
+    <string name="fullscreen_enter">Enter fullscreen</string>
+    <string name="fullscreen_exit">Exit fullscreen</string>
+</resources>
